@@ -1,7 +1,1 @@
-[
-    {
-    "id": 1,
-    "name": "Pepe",
-    "edad": 30
-    }
-]
+[{"id":1,"name":"Pepe","edad":30},{"id":4,"nombre":"Maria","edad":28},{"id":2,"nombre":"Maria","edad":28},{"id":3,"nombre":"Juan","edad":35},{"id":0,"nombre":"Juan","edad":35},{"id":7,"nombre":"Jorge","edad":60},{"id":7,"nombre":"Jorge","edad":60},{"id":7,"nombre":"Jorge","edad":60},{"id":7,"nombre":"Jorge","edad":60},{"id":8,"nombre":"Sebastian","edad":20}]
